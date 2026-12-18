@@ -1,0 +1,8 @@
+id;nombre;capacidad;ubicacion;disponible
+1;Sala Nervión;12;"Planta 1 - Ala Norte";1
+2;Sala Pas;8;"Planta 1 - Ala Sur";1
+3;Aula Formación A;25;"Planta 2 - Ala Norte";0
+4;Cabina Coworking 1;2;"Planta Baja - Zona Abierta";1
+5;Sala Besaya;6;"Planta 2 - Ala Sur";1
+6;Aula Formación B;30;"Planta 3";1
+7;Cabina Coworking 2;1;"Planta Baja - Zona Abierta";0
