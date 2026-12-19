@@ -2,7 +2,7 @@
   "info": {
     "_postman_id": "2337d282-2893-418a-b663-c611fde32b5c",
     "name": "ReservaHub API - DWES03 TE2",
-    "description": "Consultas de **ReservaHub API**, servicio REST en PHP (MVC + Front Controller) para gestionar salas y espacios de trabajo. Los datos se guardan en `data/salas.csv`.\n\nCambia la variable `base_url` de la colección según dónde se ejecute la API (por defecto `http://reservahub.local`, virtual host de XAMPP; con el servidor integrado de PHP usa `http://localhost:8000`).\n\nOrden recomendado: 1 → 2 → 3 → 4 → 5 (el DELETE borra la sala que crea el POST).",
+    "description": "Consultas de **ReservaHub API**, servicio REST en PHP (MVC + Front Controller) para gestionar salas y espacios de trabajo. Los datos se guardan en `data/salas.csv`.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "_exporter_id": "60958011",
     "_collection_link": "https://go.postman.co/collection/60958011-2337d282-2893-418a-b663-c611fde32b5c?source=collection_link"
@@ -283,7 +283,7 @@
   "variable": [
     {
       "key": "base_url",
-      "value": "http://reservahub.local"
+      "value": "https://reservahub-mcosio.onrender.com"
     },
     {
       "key": "id",
